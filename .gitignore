@@ -1,0 +1,37 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# Runtime / generated
+forest_guard.db
+output.wav
+*.wav
+report_extract.txt
+final_report_content.txt
+
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# IDE / editor
+.vscode/
+.idea/
+.cursor/
+
+# Reports (local submission files — optional: remove line to commit report)
+*.docx
+~$*.docx
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local-only assets (university logo, etc.)
+docs/rteu_logo.jpg
