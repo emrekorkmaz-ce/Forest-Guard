@@ -22,8 +22,8 @@ logger = logging.getLogger("voice_assistant")
 
 def send_to_ollama(text, temp, hum, smoke, fire, gas_level):
     """Metni ve sensör verilerini yerel Ollama modeline gönderir."""
-    system_prompt = "You are 'Forest Guard', a smart IoT assistant. YOU MUST ONLY SPEAK ENGLISH. Keep your answer to 1 short sentence, clear and suitable for text-to-speech. Never use code or markdown."
-    user_prompt = f"Sensors: Temp {temp}°C, Humidity {hum}%, Gas Level: {gas_level}, Smoke: {'Yes' if smoke == 'true' else 'No'}, Fire: {'Yes' if fire == 'true' else 'No'}. The user said: '{text}'. Reply ONLY in ENGLISH."
+    system_prompt = "You are 'Forest Guard', an IoT assistant. Speak ONLY in ENGLISH. Keep it to 1 short sentence. Never use code. If the user asks for the level/amount of smoke or gas, you MUST state the exact Gas Level number."
+    user_prompt = f"Sensors: Temp {temp}°C, Humidity {hum}%, Gas Level: {gas_level}, Smoke Detected: {'Yes' if smoke == 'true' else 'No'}, Fire Detected: {'Yes' if fire == 'true' else 'No'}. The user said: '{text}'. Reply ONLY in ENGLISH."
     
     try:
         url = Config.OLLAMA_URL.replace("generate", "chat")
