@@ -43,7 +43,7 @@ See `docs/circuit_design.png` for breadboard wiring.
 
 ### 1. Firmware (ESP32-S3)
 
-Edit `main/main.c`:
+Copy `main/wifi_config.h.example` → `main/wifi_config.h` and edit Wi-Fi + PC IP (`ipconfig`):
 
 ```c
 #define WIFI_SSID           "YOUR_WIFI_SSID"
@@ -51,6 +51,8 @@ Edit `main/main.c`:
 #define STT_URL             "http://<YOUR_PC_LAN_IP>:5000/stt"
 #define TTS_URL             "http://<YOUR_PC_LAN_IP>:5000/tts"
 ```
+
+See [RUN_LOCAL.md](RUN_LOCAL.md) for step-by-step (Turkish).
 
 Build and flash:
 

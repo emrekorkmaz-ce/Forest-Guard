@@ -46,6 +46,12 @@ def send_to_ollama(text, temp, hum, smoke, fire, gas_level):
         logger.error(f"Ollama Bağlantı Hatası: {e}")
         return "Yapay zeka sistemine bağlanılamadı."
 
+@app.route('/health', methods=['GET'])
+def health():
+    """Quick check that the PC server is running."""
+    return jsonify({"status": "ok", "service": "Forest Guard"})
+
+
 @app.route('/stt', methods=['POST'])
 def stt_endpoint():
     """ESP32'den gelen raw ses verisini metne çevirir, Ollama'ya sorar, yanıtı JSON döner."""

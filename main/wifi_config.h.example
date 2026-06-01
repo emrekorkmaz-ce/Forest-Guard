@@ -1,0 +1,10 @@
+/* Copy to wifi_config.h and edit (wifi_config.h is not committed to Git). */
+
+#pragma once
+
+#define WIFI_SSID           "YOUR_WIFI_SSID"
+#define WIFI_PASS           "YOUR_WIFI_PASSWORD"
+
+/* PC IP: run ipconfig (Windows) and use IPv4 of your Wi-Fi adapter */
+#define STT_URL             "http://192.168.1.100:5000/stt"
+#define TTS_URL             "http://192.168.1.100:5000/tts"

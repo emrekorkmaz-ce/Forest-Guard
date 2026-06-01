@@ -34,14 +34,9 @@ static bool g_smoke_detected = false;
 static bool g_fire_detected = false;
 
 /* ===================== AYARLAR ===================== */
+/* Wi-Fi and server URLs: main/wifi_config.h (copy from wifi_config.h.example) */
 
-// Wi-Fi
-#define WIFI_SSID           "YOUR_WIFI_SSID"
-#define WIFI_PASS           "YOUR_WIFI_PASSWORD"
-
-// PC running voice_assistant_server.py — use your LAN IP (ipconfig / ifconfig)
-#define STT_URL             "http://192.168.1.100:5000/stt"
-#define TTS_URL             "http://192.168.1.100:5000/tts"
+#include "wifi_config.h"
 
 // Mikrofon pinleri (INMP441)
 #define MIC_BCK_PIN         16

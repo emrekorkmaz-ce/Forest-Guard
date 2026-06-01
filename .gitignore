@@ -35,3 +35,6 @@ Desktop.ini
 
 # Local-only assets (university logo, etc.)
 docs/rteu_logo.jpg
+
+# Local Wi-Fi / server URLs (never commit)
+main/wifi_config.h
